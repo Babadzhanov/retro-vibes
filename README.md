@@ -117,4 +117,4 @@ Old version of the theme can be found [here](https://marketplace.visualstudio.co
 
 ## License
 
-[MIT](LICENSE) © [Simeon Babadzhanov](https://github.com/babadzhanov)
+[MITNC-1.0](LICENSE) © [Simeon Babadzhanov](https://github.com/babadzhanov)
